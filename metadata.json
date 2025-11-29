@@ -1,0 +1,8 @@
+{
+  "name": "HarvestGuard",
+  "description": "Smart agricultural assistant for farmers in Bangladesh, featuring weather advisories, crop management tools, and AI-powered expert advice.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
